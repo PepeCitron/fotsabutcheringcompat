@@ -16,7 +16,7 @@
                 "*-adult-male-*": "fotsa-butchering-compat:deadvombatidae-male-1-dead"
             }
         },
-        "file": "vombatidae:entities/land/vombatidae-adult.json",
+        "file": "vombatidae:entities/animal/mammal/vombatidae-adult.json",
         "dependsOn": [
             {
                 "modid": "vombatidae"
@@ -33,7 +33,7 @@
                 "*-adult-male-*": "fotsa-butchering-compat:deadvombatidae-male-1-dead"
             }
         },
-        "file": "vombatidae:entities/land/vombatidae-adult.json",
+        "file": "vombatidae:entities/animal/mammal/vombatidae-adult.json",
         "dependsOn": [
             {
                 "modid": "vombatidae"
@@ -49,7 +49,7 @@
                 "*-baby-*": "fotsa-butchering-compat:deadvombatidae-baby-1-dead"
             }
         },
-        "file": "vombatidae:entities/land/vombatidae-baby.json",
+        "file": "vombatidae:entities/animal/mammal/vombatidae-baby.json",
         "dependsOn": [
             {
                 "modid": "vombatidae"
@@ -65,7 +65,7 @@
                 "*-baby-*": "fotsa-butchering-compat:deadvombatidae-baby-1-dead"
             }
         },
-        "file": "vombatidae:entities/land/vombatidae-baby.json",
+        "file": "vombatidae:entities/animal/mammal/vombatidae-baby.json",
         "dependsOn": [
             {
                 "modid": "vombatidae"
