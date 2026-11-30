@@ -16,7 +16,7 @@
                 "*-adult-male-*": "fotsa-butchering-compat:deadmeiolaniidae-male-1-dead"
             }
         },
-        "file": "meiolaniidae:entities/land/meiolaniidae.json",
+        "file": "meiolaniidae:entities/animal/reptile/meiolaniidae-adult.json",
         "dependsOn": [
             {
                 "modid": "meiolaniidae"
@@ -33,7 +33,39 @@
                 "*-adult-male-*": "fotsa-butchering-compat:deadmeiolaniidae-male-1-dead"
             }
         },
-        "file": "meiolaniidae:entities/land/meiolaniidae.json",
+        "file": "meiolaniidae:entities/animal/reptile/meiolaniidae-adult.json",
+        "dependsOn": [
+            {
+                "modid": "meiolaniidae"
+            }
+        ]
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/-",
+        "value": {
+            "code": "butcherable",
+            "itemByType": {
+                "*-baby-*": "fotsa-butchering-compat:deadmeiolaniidae-baby-1-dead"
+            }
+        },
+        "file": "meiolaniidae:entities/animal/reptile/meiolaniidae-baby.json",
+        "dependsOn": [
+            {
+                "modid": "meiolaniidae"
+            }
+        ]
+    },
+    {
+        "op": "add",
+        "path": "/client/behaviors/-",
+        "value": {
+            "code": "butcherable",
+            "itemByType": {
+                "*-baby-*": "fotsa-butchering-compat:deadmeiolaniidae-baby-1-dead"
+            }
+        },
+        "file": "meiolaniidae:entities/animal/reptile/meiolaniidae-baby.json",
         "dependsOn": [
             {
                 "modid": "meiolaniidae"
