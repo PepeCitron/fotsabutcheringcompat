@@ -13,11 +13,10 @@
 			"code": "butcherable",
 			"itemByType": {
 				"felinae-adult-female-*": "fotsa-butchering-compat:deadfelinae-female-1-dead",
-				"felinae-adult-male-*": "fotsa-butchering-compat:deadfelinae-male-1-dead",
-				"felinae-baby-*": "fotsa-butchering-compat:deadfelinae-baby-1-dead"
+				"felinae-adult-male-*": "fotsa-butchering-compat:deadfelinae-male-1-dead"
 			}
 		},
-		"file": "felinae:entities/land/felinae.json",
+		"file": "felinae:entities/animal/mammal/felinae-adult.json",
 		"dependsOn": [ { "modid": "felinae" } ]
 	},
 	{
@@ -27,11 +26,34 @@
 			"code": "butcherable",
 			"itemByType": {
 				"felinae-adult-female-*": "fotsa-butchering-compat:deadfelinae-female-1-dead",
-				"felinae-adult-male-*": "fotsa-butchering-compat:deadfelinae-male-1-dead",
+				"felinae-adult-male-*": "fotsa-butchering-compat:deadfelinae-male-1-dead"
+			}
+		},
+		"file": "felinae:entities/animal/mammal/felinae-adult.json",
+		"dependsOn": [ { "modid": "felinae" } ]
+	},
+	{
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": {
+			"code": "butcherable",
+			"itemByType": {
 				"felinae-baby-*": "fotsa-butchering-compat:deadfelinae-baby-1-dead"
 			}
 		},
-		"file": "felinae:entities/land/felinae.json",
+		"file": "felinae:entities/animal/mammal/felinae-baby.json",
+		"dependsOn": [ { "modid": "felinae" } ]
+	},
+	{
+		"op": "add",
+		"path": "/client/behaviors/-",
+		"value": {
+			"code": "butcherable",
+			"itemByType": {
+				"felinae-baby-*": "fotsa-butchering-compat:deadfelinae-baby-1-dead"
+			}
+		},
+		"file": "felinae:entities/animal/mammal/felinae-baby.json",
 		"dependsOn": [ { "modid": "felinae" } ]
 	}
 ]

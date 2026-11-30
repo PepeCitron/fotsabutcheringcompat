@@ -16,7 +16,7 @@
                 "*-adult-male-*": "fotsa-butchering-compat:deadchelonioidea-male-1-dead"
             }
         },
-        "file": "chelonioidea:entities/water/chelonioidea-adult.json",
+        "file": "chelonioidea:entities/animal/reptile/chelonioidea-adult.json",
         "dependsOn": [
             {
                 "modid": "chelonioidea"
@@ -33,7 +33,7 @@
                 "*-adult-male-*": "fotsa-butchering-compat:deadchelonioidea-male-1-dead"
             }
         },
-        "file": "chelonioidea:entities/water/chelonioidea-adult.json",
+        "file": "chelonioidea:entities/animal/reptile/chelonioidea-adult.json",
         "dependsOn": [
             {
                 "modid": "chelonioidea"
@@ -49,7 +49,7 @@
                 "*-baby-*": "fotsa-butchering-compat:deadchelonioidea-baby-1-dead"
             }
         },
-        "file": "chelonioidea:entities/water/chelonioidea-baby.json",
+        "file": "chelonioidea:entities/animal/reptile/chelonioidea-baby.json",
         "dependsOn": [
             {
                 "modid": "chelonioidea"
@@ -65,7 +65,7 @@
                 "*-baby-*": "fotsa-butchering-compat:deadchelonioidea-baby-1-dead"
             }
         },
-        "file": "chelonioidea:entities/water/chelonioidea-baby.json",
+        "file": "chelonioidea:entities/animal/reptile/chelonioidea-baby.json",
         "dependsOn": [
             {
                 "modid": "chelonioidea"
