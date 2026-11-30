@@ -16,12 +16,8 @@
                 "*-adult-male-*": "fotsa-butchering-compat:deadcervini-male-1-dead"
             }
         },
-        "file": "cervinae:entities/land/cervini.json",
-        "dependsOn": [
-            {
-                "modid": "cervinae"
-            }
-        ]
+        "file": "cervinae:entities/animal/mammal/hooved/cervini-adult.json",
+        "dependsOn": [ { "modid": "cervinae" } ]
     },
     {
         "op": "add",
@@ -33,11 +29,57 @@
                 "*-adult-male-*": "fotsa-butchering-compat:deadcervini-male-1-dead"
             }
         },
-        "file": "cervinae:entities/land/cervini.json",
-        "dependsOn": [
-            {
-                "modid": "cervinae"
+        "file": "cervinae:entities/animal/mammal/hooved/cervini-adult.json",
+        "dependsOn": [ { "modid": "cervinae" } ]
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/-",
+        "value": {
+            "code": "butcherable",
+            "itemByType": {
+                "*-adult-female-*": "fotsa-butchering-compat:deadcervini-female-1-dead",
+                "*-adult-male-*": "fotsa-butchering-compat:deadcervini-male-1-dead"
             }
-        ]
+        },
+        "file": "cervinae:entities/animal/mammal/hooved/cervini-tamed.json",
+        "dependsOn": [ { "modid": "cervinae" } ]
+    },
+    {
+        "op": "add",
+        "path": "/client/behaviors/-",
+        "value": {
+            "code": "butcherable",
+            "itemByType": {
+                "*-adult-female-*": "fotsa-butchering-compat:deadcervini-female-1-dead",
+                "*-adult-male-*": "fotsa-butchering-compat:deadcervini-male-1-dead"
+            }
+        },
+        "file": "cervinae:entities/animal/mammal/hooved/cervini-tamed.json",
+        "dependsOn": [ { "modid": "cervinae" } ]
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/-",
+        "value": {
+            "code": "butcherable",
+            "itemByType": {
+                "*-baby-*": "fotsa-butchering-compat:deadcervini-baby-1-dead"
+            }
+        },
+        "file": "cervinae:entities/animal/mammal/hooved/cervini-baby.json",
+        "dependsOn": [ { "modid": "cervinae" } ]
+    },
+    {
+        "op": "add",
+        "path": "/client/behaviors/-",
+        "value": {
+            "code": "butcherable",
+            "itemByType": {
+                "*-baby-*": "fotsa-butchering-compat:deadcervini-baby-1-dead"
+            }
+        },
+        "file": "cervinae:entities/animal/mammal/hooved/cervini-baby.json",
+        "dependsOn": [ { "modid": "cervinae" } ]
     }
 ]
