@@ -98,6 +98,14 @@
 			"hangingShape": { "base": "butchering:creatures/modded/generichuge/huge-hanging" },
 			"excludeRewards": [],
 			"butcheringRewards": [
+				{
+					"type": "item",
+					"code": "butchering:offal-bloody",
+					"quantity": {
+						"avg": 1,
+						"var": 0.5
+					}
+				}
 			],
 			"skinningRewards": [
 			]
@@ -119,6 +127,14 @@
 			"hangingShape": { "base": "butchering:creatures/modded/genericmedium/medium-hanging" },
 			"excludeRewards": [],
 			"butcheringRewards": [
+				{
+					"type": "item",
+					"code": "butchering:offal-bloody",
+					"quantity": {
+						"avg": 1,
+						"var": 0.5
+					}
+				}
 			],
 			"skinningRewards": [
 			]

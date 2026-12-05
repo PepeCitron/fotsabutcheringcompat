@@ -77,8 +77,32 @@
 			"hangingShape": { "base": "butchering:creatures/modded/generichuge/huge-hanging" },
 			"excludeRewards": [],
 			"butcheringRewards": [
+				{
+					"type": "item",
+					"code": "butchering:primemeat-raw",
+					"quantity": {
+						"avg": 6,
+						"var": 2
+					}
+				},
+				{
+					"type": "item",
+					"code": "butchering:offal-bloody",
+					"quantity": {
+						"avg": 3,
+						"var": 0.5
+					}
+				}
 			],
 			"skinningRewards": [
+				{
+					"type": "item",
+					"code": "butchering:ivory-raw",
+					"quantity": {
+						"avg": 2.2,
+						"var": 0.5
+					}
+				}
 			]
 		},
 		"deadelephantidae-female-1-*": {
@@ -98,8 +122,32 @@
 			"hangingShape": { "base": "butchering:creatures/modded/generichuge/huge-hanging" },
 			"excludeRewards": [],
 			"butcheringRewards": [
+				{
+					"type": "item",
+					"code": "butchering:primemeat-raw",
+					"quantity": {
+						"avg": 6,
+						"var": 2
+					}
+				},
+				{
+					"type": "item",
+					"code": "butchering:offal-bloody",
+					"quantity": {
+						"avg": 3,
+						"var": 0.5
+					}
+				}
 			],
 			"skinningRewards": [
+				{
+					"type": "item",
+					"code": "butchering:ivory-raw",
+					"quantity": {
+						"avg": 2.2,
+						"var": 0.5
+					}
+				}
 			]
 		},
 		"deadelephantidae-baby-1-*": {
